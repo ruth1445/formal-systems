@@ -1,6 +1,6 @@
 # Formal Systems
-
-Exploring formal languages, mathematical logic, and automated theorem proving in Python, inspired by Douglas Hofstadter's *Gödel, Escher, Bach*.
+inspired by Douglas Hofstadter's *Gödel, Escher, Bach*, I am trying to:
+- Explore formal languages and mathematical logic and broadly, automated theorem proving using Python
 
 ## Experiments in order of occurrence in the book:
 
