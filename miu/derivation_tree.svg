@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="MIU breadth-first derivation tree through depth three">
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0 L7 3.5 L0 7 Z" fill="#8190a0"/></marker></defs>
+<rect width="100%" height="100%" fill="#fff"/>
+<path d="M360 50 L240 114" stroke="#8190a0" stroke-width="1.3" fill="none" marker-end="url(#arrow)"/><text x="307" y="78" font-family="sans-serif" font-size="11" fill="#536477">I</text>
+<path d="M360 50 L480 114" stroke="#8190a0" stroke-width="1.3" fill="none" marker-end="url(#arrow)"/><text x="427" y="78" font-family="sans-serif" font-size="11" fill="#536477">II</text>
+<path d="M240 144 L180 208" stroke="#8190a0" stroke-width="1.3" fill="none" marker-end="url(#arrow)"/><text x="217" y="172" font-family="sans-serif" font-size="11" fill="#536477">II</text>
+<path d="M480 144 L360 208" stroke="#8190a0" stroke-width="1.3" fill="none" marker-end="url(#arrow)"/><text x="427" y="172" font-family="sans-serif" font-size="11" fill="#536477">I</text>
+<path d="M480 144 L540 208" stroke="#8190a0" stroke-width="1.3" fill="none" marker-end="url(#arrow)"/><text x="517" y="172" font-family="sans-serif" font-size="11" fill="#536477">II</text>
+<path d="M180 238 L120 302" stroke="#8190a0" stroke-width="1.3" fill="none" marker-end="url(#arrow)"/><text x="157" y="266" font-family="sans-serif" font-size="11" fill="#536477">II</text>
+<path d="M360 238 L240 302" stroke="#8190a0" stroke-width="1.3" fill="none" marker-end="url(#arrow)"/><text x="307" y="266" font-family="sans-serif" font-size="11" fill="#536477">II</text>
+<path d="M540 238 L360 302" stroke="#8190a0" stroke-width="1.3" fill="none" marker-end="url(#arrow)"/><text x="457" y="266" font-family="sans-serif" font-size="11" fill="#536477">I</text>
+<path d="M540 238 L480 302" stroke="#8190a0" stroke-width="1.3" fill="none" marker-end="url(#arrow)"/><text x="517" y="266" font-family="sans-serif" font-size="11" fill="#536477">II</text>
+<path d="M540 238 L600 302" stroke="#8190a0" stroke-width="1.3" fill="none" marker-end="url(#arrow)"/><text x="577" y="266" font-family="sans-serif" font-size="11" fill="#536477">III</text>
+<rect x="333" y="20" width="54" height="30" rx="7" fill="#cfe5db" stroke="#427a64"/><text x="360" y="40" text-anchor="middle" font-family="monospace" font-size="13" fill="#263849">MI</text>
+<rect x="213" y="114" width="54" height="30" rx="7" fill="#f0f5fa" stroke="#64819a"/><text x="240" y="134" text-anchor="middle" font-family="monospace" font-size="13" fill="#263849">MIU</text>
+<rect x="453" y="114" width="54" height="30" rx="7" fill="#f0f5fa" stroke="#64819a"/><text x="480" y="134" text-anchor="middle" font-family="monospace" font-size="13" fill="#263849">MII</text>
+<rect x="150" y="208" width="60" height="30" rx="7" fill="#f0f5fa" stroke="#64819a"/><text x="180" y="228" text-anchor="middle" font-family="monospace" font-size="13" fill="#263849">MIUIU</text>
+<rect x="333" y="208" width="54" height="30" rx="7" fill="#f0f5fa" stroke="#64819a"/><text x="360" y="228" text-anchor="middle" font-family="monospace" font-size="13" fill="#263849">MIIU</text>
+<rect x="510" y="208" width="60" height="30" rx="7" fill="#f0f5fa" stroke="#64819a"/><text x="540" y="228" text-anchor="middle" font-family="monospace" font-size="13" fill="#263849">MIIII</text>
+<rect x="74" y="302" width="92" height="30" rx="7" fill="#f0f5fa" stroke="#64819a"/><text x="120" y="322" text-anchor="middle" font-family="monospace" font-size="13" fill="#263849">MIUIUIUIU</text>
+<rect x="202" y="302" width="76" height="30" rx="7" fill="#f0f5fa" stroke="#64819a"/><text x="240" y="322" text-anchor="middle" font-family="monospace" font-size="13" fill="#263849">MIIUIIU</text>
+<rect x="326" y="302" width="68" height="30" rx="7" fill="#f0f5fa" stroke="#64819a"/><text x="360" y="322" text-anchor="middle" font-family="monospace" font-size="13" fill="#263849">MIIIIU</text>
+<rect x="434" y="302" width="92" height="30" rx="7" fill="#f0f5fa" stroke="#64819a"/><text x="480" y="322" text-anchor="middle" font-family="monospace" font-size="13" fill="#263849">MIIIIIIII</text>
+<rect x="573" y="302" width="54" height="30" rx="7" fill="#f0f5fa" stroke="#64819a"/><text x="600" y="322" text-anchor="middle" font-family="monospace" font-size="13" fill="#263849">MUI</text>
+</svg>

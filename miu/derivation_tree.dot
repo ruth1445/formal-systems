@@ -1,0 +1,31 @@
+digraph MIU {
+  graph [rankdir=TB, bgcolor="white", pad=0.25, nodesep=0.18, ranksep=0.48];
+  node [shape=box, style="rounded,filled", fillcolor="#f0f5fa", color="#64819a", fontname="monospace", fontsize=11];
+  edge [color="#8190a0", fontname="sans-serif", fontsize=9, arrowsize=0.65];
+  "MI" [fillcolor="#cfe5db", color="#427a64", penwidth=2];
+  "MI";
+  "MIU";
+  "MII";
+  "MIUIU";
+  "MIIU";
+  "MIIII";
+  "MIUIUIUIU";
+  "MIIUIIU";
+  "MIIIIU";
+  "MIIIIIIII";
+  "MUI";
+  { rank=same; "MI"; }
+  { rank=same; "MIU"; "MII"; }
+  { rank=same; "MIUIU"; "MIIU"; "MIIII"; }
+  { rank=same; "MIUIUIUIU"; "MIIUIIU"; "MIIIIU"; "MIIIIIIII"; "MUI"; }
+  "MI" -> "MIU" [label="I"];
+  "MI" -> "MII" [label="II"];
+  "MIU" -> "MIUIU" [label="II"];
+  "MII" -> "MIIU" [label="I"];
+  "MII" -> "MIIII" [label="II"];
+  "MIUIU" -> "MIUIUIUIU" [label="II"];
+  "MIIU" -> "MIIUIIU" [label="II"];
+  "MIIII" -> "MIIIIU" [label="I"];
+  "MIIII" -> "MIIIIIIII" [label="II"];
+  "MIIII" -> "MUI" [label="III"];
+}
