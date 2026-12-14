@@ -2,7 +2,7 @@
 inspired by Douglas Hofstadter's *Gödel, Escher, Bach*, I am trying to:
 - Explore formal languages and mathematical logic and broadly, automated theorem proving using Python
 - Possibly connect them to the inner workings of LLMs
-- Try advocating for world models based on the proof I obtain from these experiments
+- Advocate for world models based on the proof I obtain from these experiments and thought experiments I conduct
 
 ## Experiments in order of occurrence in the book:
 
