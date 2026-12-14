@@ -10,3 +10,5 @@ Findings:
   - DFS: Inefficient depending on branch ordering
   - IDDFS: smaller search frontier
   - A* and Greedy: quicker
+
+- [Structural abstraction](structural_abstraction/) — a small GEB-inspired graph-isomorphism experiment comparing token prediction and explicit relational supervision. Pilot implementation; results pending.
